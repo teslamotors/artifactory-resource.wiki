@@ -1,0 +1,1 @@
+Welcome to the artifactory-resource wiki! @wh11teW0lf
